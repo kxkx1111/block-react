@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/block-react/static/css/main.3982bb5f.css",
+    "main.js": "/block-react/static/js/main.cf7f180d.js",
+    "index.html": "/block-react/index.html",
+    "main.3982bb5f.css.map": "/block-react/static/css/main.3982bb5f.css.map",
+    "main.cf7f180d.js.map": "/block-react/static/js/main.cf7f180d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3982bb5f.css",
+    "static/js/main.cf7f180d.js"
+  ]
+}
